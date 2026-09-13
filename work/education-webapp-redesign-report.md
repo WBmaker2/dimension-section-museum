@@ -1,6 +1,6 @@
 # 4차원 단면 박물관 구현·검증 보고서
 
-> 작성일: 2026-09-13 · 상태: 릴리스 준비 완료
+> 작성일: 2026-09-14 · 상태: 앱 릴리스 + HVC 관리자 등록 완료
 
 ## 결과 요약
 
@@ -33,4 +33,20 @@ npm run build:pages PASS
 
 ## 배포 경계
 
-`.github/workflows/deploy-pages.yml`은 `main` push 또는 수동 실행 시 lint·test·Pages build 후 `dist`만 배포합니다. 설계·감사 문서와 `work/`, `prototype/`, 원본 `source-assets/`는 Pages 결과에 포함하지 않습니다. HVC 등록은 수행하지 않습니다.
+`.github/workflows/deploy-pages.yml`은 `main` push 또는 수동 실행 시 lint·test·Pages build 후 `dist`만 배포합니다. 설계·감사 문서와 `work/`, `prototype/`, 원본 `source-assets/`는 Pages 결과에 포함하지 않습니다.
+
+## HVC 관리자 등록 결과
+
+- title: `단면 박물관`
+- URL: [https://wbmaker2.github.io/dimension-section-museum/](https://wbmaker2.github.io/dimension-section-museum/)
+- GitHub: [WBmaker2/dimension-section-museum](https://github.com/WBmaker2/dimension-section-museum)
+- tags: `수학 · 도형 · 시각화 · 시뮬레이션 · 탐구`
+- subject: `수학`
+- grade: `중학교 심화~고등학교`
+- audience: `학생`
+- interaction: `시뮬레이션`
+- 직접 업로드 WebP: `museum-gallery-v1.webp` · `1672×941` · 정상 로드 확인
+- HVC admin DB/card: 등록 및 카드 표시 verified
+- public static gallery sync: 실행하지 않음 · 5건 반영 대기
+
+HVC 관리자 등록과 public static gallery sync는 별도 전환입니다. 이번 릴리스에서는 관리자 DB/card 등록만 완료했으며, 정적 갤러리 5건 반영은 대기 상태로 유지합니다.
