@@ -29,7 +29,7 @@ npm run build       PASS
 npm run build:pages PASS
 ```
 
-초기 앱 번들은 약 251KB, Three.js lazy chunk는 약 475KB이며 500KB 초과 경고가 없습니다. 브라우저 기본 학습 흐름, 검증 오류 포커스, 모달 포커스 복귀, 토러스 V5~V8, SVG fallback, 320/768px overflow, reduced-motion, 빈 browser events를 확인했습니다. Ego 캡처는 두 차례 timeout으로 screenshot evidence unavailable로 분리 기록했습니다.
+초기 앱 번들은 약 251KB, Three.js lazy chunk는 약 475KB이며 500KB 초과 경고가 없습니다. 브라우저 기본 학습 흐름, 검증 오류 포커스, 모달 포커스 복귀, 토러스 V5~V8, SVG fallback, 320/768px overflow, reduced-motion, 빈 browser events를 확인했습니다. 공개 Pages QA에서 앱/JS/CSS/WebP/ThreeScene 및 보완한 favicon.svg 모두 HTTP 200을 확인했습니다. Ego 캡처는 두 차례 timeout으로 screenshot evidence unavailable로 분리 기록했습니다.
 
 ## 배포 경계
 
